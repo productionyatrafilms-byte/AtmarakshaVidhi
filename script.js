@@ -12,8 +12,7 @@ const volIcon = document.getElementById("volIcon");
 // const settingsBtn = document.getElementById("settingsBtn");
 // const qualityMenu = document.getElementById("qualityMenu");
 // const qualityOptions = document.querySelectorAll(".quality-option");
-// https://youtu.be/182JTFErO_o?si=XtH0-xXd03I-_EmS
-
+// https://youtu.be/5mZW49h_wOE?si=B1YHUT_cElB2PBXp
 // Load YouTube API
 const tag = document.createElement("script");
 tag.src = "https://www.youtube.com/iframe_api";
@@ -24,7 +23,7 @@ function onYouTubeIframeAPIReady() {
   player = new YT.Player("ytPlayer", {
     height: "100%",
     width: "100%",
-    videoId: "XT1lIdTltiI",
+    videoId: "5mZW49h_wOE",
     playerVars: {
       autoplay: 1,
       controls: 0,
@@ -183,9 +182,9 @@ function updateButtonStyles(selectedLang) {
 function updateText(language) {
   const h1 = document.querySelector("nav h1");
   const fallbacks = {
-    English: "Aarti",
-    Hindi: "आरती",
-    Gujrati: "આરતી",
+    English: "Atmaraksha Vidhi",
+    Hindi: "आत्मरक्षा विधि",
+    Gujrati: "આત્મરક્ષા વિધિ",
   };
 
   fetch("new1/json/data.json")
